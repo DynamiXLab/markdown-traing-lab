@@ -230,27 +230,29 @@ Markdown 使用 `#` 号表示标题，`#` 的数量代表标题层级。
 ![替代文字](图片URL)
 ```
 
-### 网络图片示例
+### 图片示例
+
+使用项目根目录的 `logo.png` 文件：
 
 ```markdown
-![Markdown Logo](https://markdown-here.com/img/icon256.png)
+![项目 Logo](./logo.png)
 ```
 
-![Markdown Logo](https://markdown-here.com/img/icon256.png)
+![项目 Logo](./logo.png)
 
 ### 本地图片示例
 
 ```markdown
-![本地图片](./images/screenshot.png)
+![项目 Logo](./logo.png)
 ```
 
 ### 带链接的图片
 
 ```markdown
-[![点击跳转](https://markdown-here.com/img/icon256.png)](https://markdown-here.com)
+[![点击跳转](./logo.png)](https://markdown-here.com)
 ```
 
-[![点击跳转](https://markdown-here.com/img/icon256.png)](https://markdown-here.com)
+[![点击跳转](./logo.png)](https://markdown-here.com)
 
 > **提示：** 如果图片加载失败，会显示 `[]` 中的**替代文字**。
 
@@ -541,7 +543,7 @@ ___
 - [Markdown 官方教程](https://daringfireball.net/projects/markdown/)
 - [GitHub 的 Markdown 指南](https://docs.github.com/zh/get-started/writing-on-github)
 
-![学习笔记](https://markdown-here.com/img/icon256.png)
+![学习笔记](./logo.png)
 
 ### 学习进度
 
