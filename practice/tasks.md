@@ -1,141 +1,141 @@
-# Practice Tasks
+# 练习任务
 
-> Format the raw text in `starter.md` using Markdown.  
-> Save your result as `my-homework.md`.
-
----
-
-## Step 1 — Fill in the Blanks
-
-Open `starter.md` and replace every `______` with your real info:
-
-- Your name
-- Your age
-- Your class
-- Your role (e.g. 中学生 / 大学生 / 程序员)
-- Your favorite color
-
-These serve as the **fill-in-the-blank** part of the exam.
+> 把 `starter.md` 里的原始文本用 Markdown 格式化。  
+> 把结果保存为 `my-homework.md`。
 
 ---
 
-## Step 2 — Apply Markdown Formatting
+## 第一步 —— 填空
 
-Format the rest of the text as described below.
+打开 `starter.md`，把每个 `______` 替换成你自己的真实信息：
 
-### 2.1 Title
+- 你的名字
+- 你的年龄
+- 你的班级
+- 你的身份（如：中学生 / 大学生 / 程序员）
+- 你最喜欢的颜色
 
-The line `大家好` should be a **level-1 heading**.
+这些就是试卷的**填空题**部分。
 
-### 2.2 Bold
+---
 
-These words should be **bold**:
+## 第二步 —— 应用 Markdown 格式
 
-- Markdown (wherever it appears)
-- 数学, 英语, 信息技术, 体育 (in the favorite subjects list)
+按下面要求格式化整篇文本。
+
+### 2.1 标题
+
+把 `大家好` 设为 **一级标题**。
+
+### 2.2 粗体
+
+以下词语要加**粗体**：
+
+- Markdown（所有出现的地方）
+- 数学、英语、信息技术、体育（在"喜欢的科目"列表里）
 - 学习目标
 
-### 2.3 Italic
+### 2.3 斜体
 
-These phrases should be *italic*:
+以下名言要设为*斜体*：
 
 - 一分耕耘一分收获
 - 千里之行始于足下
 - 学而不思则罔
 
-### 2.4 Quote
+### 2.4 引用
 
-The line `这就是我今天的分享谢谢大家` should become a **blockquote**.
+把 `这就是我今天的分享谢谢大家` 变成**引用**。
 
-Also, add a new quote at the very beginning of the formatted document:
+另外，在文档最开头加一句引用：
 
 > 以下是我的自我介绍
 
-### 2.5 Unordered List
+### 2.5 无序列表
 
-Turn the daily schedule (from `我每天的学习安排是这样的` down to `晚上有时间的话会看看课外书`) into an **unordered list**.
+把"我每天的学习安排"后面的内容（从 `早上起床之后我会先背英语单词` 到 `晚上有时间的话会看看课外书`）改为**无序列表**。
 
-### 2.6 Ordered List
+### 2.6 有序列表
 
-Turn the study goals (from `我的学习目标` down to `完成这个训练营的所有练习`) into an **ordered list**.
+把"我的学习目标"下面的内容（从 `期末考试成绩进入班级前十名` 到 `完成这个训练营的所有练习`）改为**有序列表**。
 
-### 2.7 Nested List
+### 2.7 嵌套列表
 
-Under the goal `学会用 Markdown 写学习笔记`, add these as **nested sub-items** (unordered):
+在目标 `学会用 Markdown 写学习笔记` 下面，添加**无序嵌套子项**：
 
 - 标题
 - 粗体与斜体
 - 列表
 - 表格
 
-### 2.8 Table
+### 2.8 表格
 
-Create a **table** with 2 columns (`科目` and `喜欢的原因`) for the favorite subjects, and fill in at least 3 rows. You can make up the reasons.
+为"喜欢的科目"创建一个两列表格（`科目` 和 `喜欢的原因`），至少填 3 行，原因可自由发挥。
 
-Example:
+示例：
 
 | 科目 | 喜欢的原因 |
 |------|-----------|
 | 数学 | 解题很有成就感 |
 | 英语 | 可以和外国人交流 |
 
-### 2.9 Task List
+### 2.9 任务列表
 
-Turn item (from `上面的目标我目前完成了`) into a **task list** -- pick at least 2 as completed (`[x]`) and the rest as pending (`[ ]`).
+把"上面的目标我目前完成了"下面的内容改为**任务列表**——至少 2 项标为已完成 `[x]`，其余标为未完成 `[ ]`。
 
-### 2.10 Horizontal Rule
+### 2.10 分割线
 
-Add a **horizontal rule** between each major section (headings: 学习安排 / 喜欢的科目 / 学习目标 / 完成情况 / 名言).
+在以下每个大段之间加一条**分割线**（标题：学习安排 / 喜欢的科目 / 学习目标 / 完成情况 / 名言）。
 
-### 2.11 Image
+### 2.11 图片
 
-Insert the project logo at the bottom, resized to `width="120"`.
+在文档末尾插入项目 Logo，限制宽度 `width="120"`。
 
-### 2.12 Code Block
+### 2.12 行内代码
 
-Wrap this sentence in an **inline code** span:
+把下面这句话用**行内代码**包裹：
 
 ```
 Markdown is awesome
 ```
 
-Put it at the very end of the document.
+放在文档最末尾。
 
 ---
 
-## Reference: Expected Structure
+## 参考结构
 
 ```
 > 以下是我的自我介绍
 
-# 大家好          ← H1
+# 大家好          ← 一级标题
 
 我叫___，今年___岁……
 
-> 这就是我今天的分享谢谢大家    ← quote
+> 这就是我今天的分享谢谢大家    ← 引用
 
 ---
 
-> Markdown is awesome           ← inline code
+> Markdown is awesome           ← 行内代码
 ```
 
 ---
 
-## Grading Rubric
+## 评分表
 
-| Requirement     | Points | Check |
-|-----------------|--------|-------|
-| Fill in blanks  | 10     |       |
-| H1 title        | 5      |       |
-| Bold (*2)       | 10     |       |
-| Italic (*3)     | 10     |       |
-| Blockquote (*2) | 10     |       |
-| Unordered list  | 10     |       |
-| Ordered list    | 10     |       |
-| Nested list     | 5      |       |
-| Table           | 10     |       |
-| Task list       | 10     |       |
-| Horizontal rule | 5      |       |
-| Image           | 5      |       |
-| Inline code     | 5      |       |
-| **Total**       | **105**|       |
+| 要求 | 分值 | 自评 |
+|------|:----:|:----:|
+| 填空 | 10 | |
+| 一级标题 | 5 | |
+| 粗体（×3处） | 10 | |
+| 斜体（×3处） | 10 | |
+| 引用（×2处） | 10 | |
+| 无序列表 | 10 | |
+| 有序列表 | 10 | |
+| 嵌套列表 | 5 | |
+| 表格 | 10 | |
+| 任务列表 | 10 | |
+| 分割线 | 5 | |
+| 图片 | 5 | |
+| 行内代码 | 5 | |
+| **总分** | **105** | |

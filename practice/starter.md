@@ -1,6 +1,6 @@
-# Starter — Raw Text
+# 原始文本
 
-Edit this file with Markdown formatting according to the requirements in `tasks.md`.
+按 `tasks.md` 的要求，用 Markdown 格式化下面的内容。
 
 ---
 

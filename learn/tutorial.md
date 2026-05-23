@@ -1,51 +1,51 @@
-# Markdown Tutorial
+# Markdown 学习教程
 
-Markdown is a lightweight markup language that uses symbols like `#`, `*`, and `>` to format text quickly. It's great for notes, docs, and README files.
+Markdown 是一种轻量级标记语言，用 `#`、`*`、`>` 等符号快速排版文字，适合写笔记、文档和 README。
 
 ---
 
-## Headings
+## 标题
 
-Use `#` — the more `#`, the lower the level. Add a space after `#`.
-
-```markdown
-# Heading 1
-## Heading 2
-### Heading 3
-```
-
-## Bold & Italic
+`#` 的数量表示层级，`#` 后要加空格。
 
 ```markdown
-*italic*   **bold**   ***bold italic***
+# 一级标题
+## 二级标题
+### 三级标题
 ```
 
-## Unordered List
+## 粗体与斜体
 
 ```markdown
-- Apple
-- Banana
-- Cherry
-  - Nested item (indent 2 spaces)
+*斜体*   **粗体**   ***粗斜体***
 ```
 
-## Ordered List
+## 无序列表
 
 ```markdown
-1. First step
-2. Second step
-3. Third step
+- 苹果
+- 香蕉
+- 樱桃
+  - 嵌套子项（缩进 2 空格）
 ```
 
-## Links
+## 有序列表
 
 ```markdown
-[display text](https://example.com)
+1. 第一步
+2. 第二步
+3. 第三步
 ```
 
-## Images
+## 链接
 
-Standard Markdown can't resize images, but you can use the HTML `<img>` tag:
+```markdown
+[显示文字](https://example.com)
+```
+
+## 图片
+
+标准 Markdown 不支持调图片大小，可以用 HTML 的 `<img>` 标签：
 
 ```markdown
 <img src="../logo.png" width="200" alt="Logo">
@@ -53,61 +53,63 @@ Standard Markdown can't resize images, but you can use the HTML `<img>` tag:
 
 <img src="../logo.png" width="200" alt="Logo">
 
-Image wrapped in a link:
+图片也可以包上链接：
 
 ```markdown
 [<img src="../logo.png" width="100">](https://example.com)
 ```
 
-## Blockquotes
+## 引用
 
 ```markdown
-> This is a quote
+> 这是一段引用文字
 ```
 
-## Inline Code & Code Blocks
+## 代码
 
-Inline: wrap text with backticks `` ` ``.
+一句话里的代码用反引号 `` ` `` 包裹：
 
-Code blocks: wrap with triple backticks. Add a language name for syntax highlighting.
+```markdown
+请使用 `print("hello")` 输出。
+```
 
-````markdown
-Use `print("hello")` to output.
+多行代码用三个反引号，后面可以写语言名来高亮：
 
-```python
+```markdown
+\```python
 print("Hello, World!")
+\```
 ```
-````
 
-## Tables
+## 表格
 
 ```markdown
-| Name  | Age | City  |
-|-------|-----|-------|
-| Alice | 18  | Beijing |
-| Bob   | 20  | Shanghai |
+| 姓名 | 年龄 | 城市 |
+|------|------|------|
+| 小明 | 18   | 北京 |
+| 小红 | 20   | 上海 |
 ```
 
-| Name  | Age | City  |
-|-------|-----|-------|
-| Alice | 18  | Beijing |
-| Bob   | 20  | Shanghai |
+| 姓名 | 年龄 | 城市 |
+|------|------|------|
+| 小明 | 18   | 北京 |
+| 小红 | 20   | 上海 |
 
-Add `:` in the separator row to align: `:---` left, `:---:` center, `---:` right.
+在分隔行加 `:` 控制对齐（`:---` 左对齐、`:---:` 居中、`---:` 右对齐）。
 
-## Task Lists
+## 任务列表
 
 ```markdown
-- [ ] Todo
-- [x] Done
+- [ ] 待办
+- [x] 已完成
 ```
 
-- [ ] Todo
-- [x] Done
+- [ ] 待办
+- [x] 已完成
 
-## Horizontal Rule
+## 分割线
 
-Three `---` or `***`.
+三个 `---` 或 `***` 即可。
 
 ```markdown
 ---
@@ -115,10 +117,10 @@ Three `---` or `***`.
 
 ---
 
-## Recommended Editor: SiYuan Note (思源笔记)
+## 推荐编辑器：思源笔记
 
-Try all the syntax above in **SiYuan Note** — a WYSIWYG editor that renders Markdown in real time and saves files as `.md` automatically. Perfect for beginners.
+以上所有语法，推荐在 **思源笔记** 中练习。思源笔记是 **所见即所得** 编辑器——你输入 Markdown 符号，它实时渲染成排版效果，同时自动在后台保存为 `.md` 文件，非常适合新手上手。
 
 ---
 
-> *Tutorial done? Flip to the practice tasks! →* `../practice/tasks.md`
+> *教程结束。学完了？翻到练习任务看看吧 →* `../practice/tasks.md`
