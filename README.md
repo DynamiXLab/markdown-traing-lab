@@ -25,10 +25,10 @@ markdown-lab/
    git clone 到本地
    ↓
 ③ 建分支
-   git checkout -b 学号-姓名拼音
+   git checkout -b user/学号-姓名拼音
    ↓
 ④ 改作业
-   照着 answer.pdf 把 source.md 改成 my-homework.md
+   按照要求完成任务
    ↓
 ⑤ 推送
    git push 然后发起 Pull Request
@@ -50,28 +50,27 @@ cd markdown-traing-lab
 **第三步：创建你的分支**
 
 ```bash
-git checkout -b 学号+姓名
+git checkout -b user/学号-姓名拼音
 ```
 
-分支命名规则：**学号 + 姓名拼音首字母**，例如：
+分支命名规则：**user/学号-姓名拼音**，例如：
 
 ```
-2230617017-linhaixin
+user/2230617017-linhaixin
 ```
 
 **第四步：改作业**
 
 - 打开 `guide/syntax.md` 看一眼每个符号的作用
 - 打开 `exam/source.md`，照着 `exam/answer.pdf` 的样子
-- 用 Markdown 把 `source.md` 排好版
-- 存为 `my-homework.md`
+- 用 Markdown 把 `source.md` 排好版，直接修改这个文件即可
 
 **第五步：提交并推送**
 
 ```bash
-git add my-homework.md
+git add exam/source.md
 git commit -m "提交入队作业：2230617017-linhaixin"
-git push origin 2230617017-linhaixin
+git push origin user/2230617017-linhaixin
 ```
 
 推送后在 GitHub 上发起 Pull Request 即可。
@@ -79,15 +78,15 @@ git push origin 2230617017-linhaixin
 ## 分支命名规则
 
 ```
-学号-姓名拼音
+user/学号-姓名拼音
 ```
 
 示例：
 
 | 示例 | 说明 |
 |------|------|
-| `2230617017-linhaixin` | 学号 2230617017，姓名林海鑫 |
-| `2230617021-zhangsan` | 学号 2230617021，姓名张三 |
+| `user/2230617017-linhaixin` | 学号 2230617017，姓名林海鑫 |
+| `user/2230617021-zhangsan` | 学号 2230617021，姓名张三 |
 
 ## 推荐编辑器
 
