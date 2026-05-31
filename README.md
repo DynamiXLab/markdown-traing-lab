@@ -18,10 +18,20 @@ markdown-lab/
 ## 提交流程
 
 ```
- ① Fork              ② Clone              ③ 改作业              ④ 推送
- 在 GitHub 上        git clone 到          照着 answer.pdf       git push 到
- Fork 本仓库         你自己的仓库           把 source.md          你的分支
-                                          改成 my-homework.md
+① Fork
+   在 GitHub 上 Fork 本仓库到自己账号下
+   ↓
+② Clone
+   git clone 到本地
+   ↓
+③ 建分支
+   git checkout -b 学号-姓名拼音
+   ↓
+④ 改作业
+   照着 answer.pdf 把 source.md 改成 my-homework.md
+   ↓
+⑤ 推送
+   git push 然后发起 Pull Request
 ```
 
 ### 详细步骤
